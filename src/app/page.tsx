@@ -10,7 +10,7 @@ export default async function Home() {
           alt='bg'
           className='absolute inset-0 w-full h-screen object-cover z-0'
         />
-        <p className='relative z-30'>Next.js has {stars} ⭐️</p>;
+        <p className='relative z-30 text-black'>Next.js has {stars} ⭐️</p>;
       </section>
     </>
   );
