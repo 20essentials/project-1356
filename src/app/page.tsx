@@ -8,9 +8,9 @@ export default async function Home() {
         <img
           src='/assets/bg.svg'
           alt='bg'
-          className='absolute inset-0 w-full h-screen object-cover'
+          className='absolute inset-0 w-full h-screen object-cover z-0'
         />
-        <p>Next.js has {stars} ⭐️</p>;
+        <p className='relative z-30'>Next.js has {stars} ⭐️</p>;
       </section>
     </>
   );
